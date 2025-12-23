@@ -1,3 +1,25 @@
+# ☕ Coffee UI
+
+Frontend application for the Coffee project.
+This Angular UI connects to the Coffee API backend and allows users to view and manage coffee items and orders.
+
+---
+
+## 🚀 Tech Stack
+- Angular
+- TypeScript
+- HTML / CSS
+- Node.js & npm
+
+---
+
+## 🔗 Backend Integration
+This UI connects to the Coffee API (Spring Boot):
+
+- Backend Repo: https://github.com/mohank2300/coffee-api
+- API Base URL (local): http://localhost:8080
+
+
 # CoffeeUi
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.
